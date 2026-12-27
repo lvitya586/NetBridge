@@ -27,3 +27,13 @@ The following links point to Markdown chapters in the repository's `docs/` direc
 NetBridge is not affiliated with Ariston and does not represent the manufacturer's official position.
 
 Experiments involving bus communication and emulated devices may affect the operation of connected equipment. The findings do not constitute manufacturer approval or a safety guarantee.
+
+## Community Contributions
+
+Community-provided eBUS logs are very welcome and can help improve our understanding of the BridgeNet protocol.
+
+Logs from any system configuration are useful, although more complex setups with multiple heating zones, controllers, or additional BridgeNet devices are particularly interesting.
+
+The current research focus is the `2038` opcode, but contributions covering other parts of the protocol are equally appreciated.
+
+If you'd like to contribute, please visit the [BridgeNet/eBUS Raw Log Collection](https://github.com/lvitya586/NetBridge/issues/1#issue-7319037900) issue.
