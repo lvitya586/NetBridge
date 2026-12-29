@@ -1,6 +1,6 @@
 # NetBridge
 
-**Version: v0.1**
+**Version: v0.1.1**
 
 **Ariston BridgeNet / eBUS Protocol Research and System Discovery**
 
@@ -30,10 +30,18 @@ Experiments involving bus communication and emulated devices may affect the oper
 
 ## Community Contributions
 
-Community-provided eBUS logs are very welcome and can help improve our understanding of the BridgeNet protocol.
+Thank you to everyone who has joined the effort and shared captures so far. Your bus dumps directly help test open hypotheses across real hardware setups.
 
-Logs from any system configuration are useful, although more complex setups with multiple heating zones, controllers, or additional BridgeNet devices are particularly interesting.
+Further raw logs remain welcome from any installation, especially multi-zone setups or systems with extra BridgeNet modules. Current focus areas include opcode `2038` and fault records (`2002` / `2004`), though captures from other message families help just as much.
 
-The current research focus is the `2038` opcode, but contributions covering other parts of the protocol are equally appreciated.
+If you'd like to contribute, please visit the [BridgeNet/eBUS Raw Log Collection](https://github.com) issue.
 
-If you'd like to contribute, please visit the [BridgeNet/eBUS Raw Log Collection](https://github.com/lvitya586/NetBridge/issues/1#issue-7319037900) issue.
+## Sources and Acknowledgements
+
+NetBridge builds on independent community work published before this project began. Special thanks go to the authors and threads that laid the groundwork and inspired deeper analysis:
+
+- **[john30](https://github.com)** — creator and maintainer of `ebusd`, `ebusd-configuration`, and `ebusd-esp32`, providing the daemon, firmware, and tooling that make eBUS logging and analysis possible.
+- **[ysard](https://github.com)** — Chaffoteaux Mira C Green configuration and reverse engineering, which documented error frames, zone masks, and early opcode notes.
+- **[wrongisthenewright](https://github.com)** — Ariston BridgeNet `ebusd` CSV definitions and message notes that helped guide early protocol analysis.
+- **[Home Assistant community](https://home-assistant.io)** — the Ariston `ebusd` discussion thread, where users shared live dumps, config snippets, and test results.
+- **[gatisvil](https://github.com)** and **[smvicente](https://github.com)** — thank you for sharing external bus captures that helped check and refine open hypotheses across different setups.

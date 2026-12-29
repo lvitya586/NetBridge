@@ -20,6 +20,8 @@ NetBridge research has investigated three functionally distinct areas of communi
 | `2010` / `2020` | `2010`, `2020` | Publishing object values and configuration data |
 | `203x` | `2031`, `2034`, `2036`, `2038`, `203A`, `203B`, `203C`, `203D` | System discovery, configuration negotiation, structural information, and installer communication |
 
+| 2002 / 2004 | `2002`, `2004` | Fault log queries and live error notices |
+
 This distinction is based on observed communication patterns. Other opcodes, such as `2050` and `2051`, also appear in bus logs. The documented list is not the complete BridgeNet opcode set.
 
 ## 9.3. `200x` Object Communication
@@ -50,3 +52,9 @@ Opcode-specific references for system discovery, participant state, structural a
 | 9.5.6 | `203C` | [Installer-Menu Requests](protocol/203c.md) |
 | 9.5.7 | `203D` | [Installer-Menu Responses](protocol/203d.md) |
 | 9.5.8 | `2038` | [Structural and Role-Reference Advertisement](protocol/2038.md) |
+
+## 9.6. 2002 / 2004 Error Communication
+
+Error-history queries (`2002`), live fault appearance/clearance broadcasts (`2004`), scope-bit analysis, and attribution to foundational community research:
+
+**[9.6. 2002 / 2004 Error Communication](protocol/2002-2004.md)**

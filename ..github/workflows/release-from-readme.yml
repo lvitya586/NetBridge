@@ -1,0 +1,43 @@
+name: Release from README version
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - README.md
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract version from README.md
+        id: ver
+        run: |
+          VERSION=$(grep -oE '\*\*Version:[[:space:]]*(v?[0-9]+\.[0-9]+(\.[0-9]+)?)\*\*' README.md | head -n1 | grep -oE 'v?[0-9]+\.[0-9]+(\.[0-9]+)?')
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Create tag and GitHub Release if missing
+        if: steps.ver.outputs.version != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.ver.outputs.version }}
+        run: |
+          if git rev-parse "$TAG" >/dev/null 2>&1; then
+            echo "Tag $TAG already exists, skipping."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git tag -a "$TAG" -m "Release $TAG"
+          git push origin "$TAG"
+          NOTES=$(git log -1 --pretty=%B)
+          gh release create "$TAG" --title "$TAG" --notes "$NOTES"
