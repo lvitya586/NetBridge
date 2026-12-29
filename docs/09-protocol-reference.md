@@ -19,8 +19,7 @@ NetBridge research has investigated three functionally distinct areas of communi
 | `200x` | `2000`, `2001`, `200E`, `200F` | Querying objects and returning values and attributes |
 | `2010` / `2020` | `2010`, `2020` | Publishing object values and configuration data |
 | `203x` | `2031`, `2034`, `2036`, `2038`, `203A`, `203B`, `203C`, `203D` | System discovery, configuration negotiation, structural information, and installer communication |
-
-| 2002 / 2004 | `2002`, `2004` | Fault log queries and live error notices |
+| `2002 / 2004` | `2002`, `2004` | Fault log queries and live error notices |
 
 This distinction is based on observed communication patterns. Other opcodes, such as `2050` and `2051`, also appear in bus logs. The documented list is not the complete BridgeNet opcode set.
 

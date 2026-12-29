@@ -34,14 +34,14 @@ Thank you to everyone who has joined the effort and shared captures so far. Your
 
 Further raw logs remain welcome from any installation, especially multi-zone setups or systems with extra BridgeNet modules. Current focus areas include opcode `2038` and fault records (`2002` / `2004`), though captures from other message families help just as much.
 
-If you'd like to contribute, please visit the [BridgeNet/eBUS Raw Log Collection](https://github.com) issue.
+If you'd like to contribute, please visit the [BridgeNet/eBUS Raw Log Collection](https://github.com/lvitya586/NetBridge/issues/1#issue-7319037900) issue.
 
 ## Sources and Acknowledgements
 
 NetBridge builds on independent community work published before this project began. Special thanks go to the authors and threads that laid the groundwork and inspired deeper analysis:
 
-- **[john30](https://github.com)** — creator and maintainer of `ebusd`, `ebusd-configuration`, and `ebusd-esp32`, providing the daemon, firmware, and tooling that make eBUS logging and analysis possible.
-- **[ysard](https://github.com)** — Chaffoteaux Mira C Green configuration and reverse engineering, which documented error frames, zone masks, and early opcode notes.
-- **[wrongisthenewright](https://github.com)** — Ariston BridgeNet `ebusd` CSV definitions and message notes that helped guide early protocol analysis.
-- **[Home Assistant community](https://home-assistant.io)** — the Ariston `ebusd` discussion thread, where users shared live dumps, config snippets, and test results.
-- **[gatisvil](https://github.com)** and **[smvicente](https://github.com)** — thank you for sharing external bus captures that helped check and refine open hypotheses across different setups.
+- **[john30](https://github.com/john30/ebusd)** — creator and maintainer of `ebusd`, `ebusd-configuration`, and `ebusd-esp32`, providing the daemon, firmware, and tooling that make eBUS logging and analysis possible.
+- **[ysard](https://github.com/ysard/ebusd_configuration_chaffoteaux_bridgenet)** — Chaffoteaux Mira C Green configuration and reverse engineering, which documented error frames, zone masks, and early opcode notes.
+- **[wrongisthenewright](https://github.com/wrongisthenewright/ebusd-configuration-ariston-bridgenet)** — Ariston BridgeNet `ebusd` CSV definitions and message notes that helped guide early protocol analysis.
+- **[Home Assistant community](https://community.home-assistant.io/t/ariston-group-integration-via-ebusd/738887)** — the Ariston `ebusd` discussion thread, where users shared live dumps, config snippets, and test results.
+- **[gatisvil](https://github.com/gatisvil)** and **[smvicente](https://github.com/smvicente)** — thank you for sharing external bus captures that helped check and refine open hypotheses across different setups.

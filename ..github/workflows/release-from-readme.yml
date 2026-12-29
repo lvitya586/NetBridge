@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - main
     paths:
       - README.md
 
@@ -22,7 +23,8 @@ jobs:
       - name: Extract version from README.md
         id: ver
         run: |
-          VERSION=$(grep -oE '\*\*Version:[[:space:]]*(v?[0-9]+\.[0-9]+(\.[0-9]+)?)\*\*' README.md | head -n1 | grep -oE 'v?[0-9]+\.[0-9]+(\.[0-9]+)?')
+          VERSION=$(grep -iEo 'Version:[*[:space:]]*(v?[0-9]+\.[0-9]+(\.[0-9]+)?)' README.md | head -n1 | grep -Eo 'v?[0-9]+\.[0-9]+(\.[0-9]+)?')
+          echo "Detected version: '$VERSION'"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Create tag and GitHub Release if missing
